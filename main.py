@@ -59,10 +59,10 @@ booking_function ={
             },
             "passanger_name":{
                 "type": "string",
-                "description": " Full name of the passanger",
+                "description": " Full name of the passenger",
             }
         },
-        "reqyured": ["destination_city","departure_date", "return_date", "passanger_name"],
+        "required": ["destination_city","departure_date", "return_date", "passanger_name"],
         "additionalProperties": False
     }
 }
